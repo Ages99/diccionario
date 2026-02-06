@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Studocu Helper",
+  "version": "0.1.0",
+  "description": "Atajos y utilidades de estudio para Studocu (sin bypass de pago).",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.studocu.com/*"],
+  "action": {
+    "default_title": "Studocu Helper",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.studocu.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

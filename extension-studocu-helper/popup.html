@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Studocu Helper</title>
+    <style>
+      body {
+        margin: 0;
+        width: 300px;
+        font-family: Inter, system-ui, sans-serif;
+        background: #f6f8fc;
+        color: #1f2430;
+      }
+      .wrap {
+        padding: 12px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+      p {
+        margin: 0 0 10px;
+        font-size: 12px;
+      }
+      .timer {
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      .row {
+        display: flex;
+        gap: 8px;
+      }
+      button,
+      a.btn {
+        flex: 1;
+        border: 0;
+        border-radius: 8px;
+        padding: 8px;
+        cursor: pointer;
+        background: #0f6fff;
+        color: #fff;
+        text-decoration: none;
+        text-align: center;
+        font-size: 13px;
+      }
+      button.secondary,
+      a.secondary {
+        background: #5a657a;
+      }
+      .block {
+        margin-top: 10px;
+      }
+      small {
+        display: block;
+        margin-top: 10px;
+        color: #5a657a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Studocu Helper</h1>
+      <p>Utilidades de estudio sin vulnerar restricciones de acceso.</p>
+      <div class="timer" id="timer">25:00</div>
+      <div class="row">
+        <button id="start">Iniciar</button>
+        <button class="secondary" id="reset">Reset</button>
+      </div>
+
+      <div class="row block">
+        <a class="btn" href="https://www.studocu.com/" target="_blank" rel="noreferrer">Abrir Studocu</a>
+        <a class="btn secondary" href="https://www.studocu.com/es/support" target="_blank" rel="noreferrer">Soporte</a>
+      </div>
+
+      <small>No desbloquea documentos ni elimina blur/paywall.</small>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>

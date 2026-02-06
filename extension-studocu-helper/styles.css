@@ -1,0 +1,47 @@
+#studocu-helper-card {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  width: 240px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #d6d9e0;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+  color: #1d2433;
+}
+
+#studocu-helper-card h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+#studocu-helper-card p {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+
+#studocu-helper-card .sh-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+#studocu-helper-card button {
+  border: none;
+  border-radius: 8px;
+  padding: 6px 8px;
+  cursor: pointer;
+  font-size: 12px;
+  background: #0f6fff;
+  color: #fff;
+}
+
+#studocu-helper-card small {
+  display: block;
+  color: #5a657a;
+  font-size: 11px;
+}
